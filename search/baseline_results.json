@@ -1,0 +1,459 @@
+{
+  "best_single_basis_K1": {
+    "verdict": {
+      "valid": true,
+      "instance": "LBM-D3-M9-R6-Q150",
+      "Q": 137,
+      "num_shells": 11,
+      "num_segments": 1,
+      "T_min": 0.9983309584,
+      "T_max": 1.8282077476,
+      "certified_ratio_lo": 1.8312642038,
+      "certified_ratio_hi": 1.8312642038,
+      "score": 1.8312642,
+      "record_ratio": 1.35693106,
+      "record_cutoff": 1.35703106,
+      "beats_record": true
+    },
+    "certificate": {
+      "instance": "LBM-D3-M9-R6-Q150",
+      "shells": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          4
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          4
+        ]
+      ],
+      "bases": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      ],
+      "breakpoints": [
+        {
+          "type": "algebraic",
+          "basis_index": 0,
+          "shell_pos": 10,
+          "lo": "4991/5000",
+          "hi": "624/625"
+        },
+        {
+          "type": "algebraic",
+          "basis_index": 0,
+          "shell_pos": 7,
+          "lo": "18281/10000",
+          "hi": "18283/10000"
+        }
+      ],
+      "claimed_ratio": 1.8312642
+    }
+  },
+  "best_R5_Q150": {
+    "verdict": {
+      "valid": true,
+      "instance": "LBM-D3-M9-R6-Q150",
+      "Q": 149,
+      "num_shells": 13,
+      "num_segments": 7,
+      "T_min": 0.7033766566,
+      "T_max": 1.9985838894,
+      "certified_ratio_lo": 2.8414134455,
+      "certified_ratio_hi": 2.8414134455,
+      "score": 2.84141345,
+      "record_ratio": 1.35693106,
+      "record_cutoff": 1.35703106,
+      "beats_record": true
+    },
+    "certificate": {
+      "instance": "LBM-D3-M9-R6-Q150",
+      "shells": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          3
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ],
+      "bases": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      ],
+      "breakpoints": [
+        {
+          "type": "algebraic",
+          "basis_index": 0,
+          "shell_pos": 4,
+          "lo": "7033/10000",
+          "hi": "1407/2000"
+        },
+        {
+          "type": "algebraic",
+          "basis_index": 0,
+          "shell_pos": 7,
+          "lo": "1759/2500",
+          "hi": "3519/5000"
+        },
+        {
+          "type": "algebraic",
+          "basis_index": 1,
+          "shell_pos": 1,
+          "lo": "8543/10000",
+          "hi": "1709/2000"
+        },
+        {
+          "type": "algebraic",
+          "basis_index": 2,
+          "shell_pos": 2,
+          "lo": "419/400",
+          "hi": "10477/10000"
+        },
+        {
+          "type": "algebraic",
+          "basis_index": 3,
+          "shell_pos": 0,
+          "lo": "2729/2500",
+          "hi": "5459/5000"
+        },
+        {
+          "type": "algebraic",
+          "basis_index": 4,
+          "shell_pos": 4,
+          "lo": "19379/10000",
+          "hi": "19381/10000"
+        },
+        {
+          "type": "algebraic",
+          "basis_index": 5,
+          "shell_pos": 1,
+          "lo": "499/250",
+          "hi": "9981/5000"
+        },
+        {
+          "type": "algebraic",
+          "basis_index": 6,
+          "shell_pos": 1,
+          "lo": "3997/2000",
+          "hi": "19987/10000"
+        }
+      ],
+      "claimed_ratio": 2.84141345
+    }
+  },
+  "best_Q125": {
+    "verdict": {
+      "valid": true,
+      "instance": "LBM-D3-M9-R6-Q150",
+      "Q": 113,
+      "num_shells": 11,
+      "num_segments": 1,
+      "T_min": 0.697953322,
+      "T_max": 0.9527755844,
+      "certified_ratio_lo": 1.3650992901,
+      "certified_ratio_hi": 1.3650992901,
+      "score": 1.36509929,
+      "record_ratio": 1.35693106,
+      "record_cutoff": 1.35703106,
+      "beats_record": true
+    },
+    "certificate": {
+      "instance": "LBM-D3-M9-R6-Q150",
+      "shells": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          3
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "bases": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      ],
+      "breakpoints": [
+        {
+          "type": "algebraic",
+          "basis_index": 0,
+          "shell_pos": 4,
+          "lo": "6979/10000",
+          "hi": "6981/10000"
+        },
+        {
+          "type": "algebraic",
+          "basis_index": 0,
+          "shell_pos": 3,
+          "lo": "9527/10000",
+          "hi": "9529/10000"
+        }
+      ],
+      "claimed_ratio": 1.36509929
+    }
+  }
+}

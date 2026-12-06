@@ -1,0 +1,72 @@
+{
+  "instance": "LBM-D3-M9-R6-Q150",
+  "universal_Z3_T_min": 0.697953322,
+  "full_lattice_R6_Q2197_upper_bound": 6.211037,
+  "benchmarks": [
+    {
+      "label": "Spiller & Duenweg (2020) Tab. II",
+      "Q": 113,
+      "num_shells": 11,
+      "max_R": 4,
+      "num_segments": 1,
+      "T_min": 0.697953322,
+      "T_max": 0.9470745124,
+      "certified_ratio_lo": 1.3569310189,
+      "certified_ratio_hi": 1.3569310189,
+      "verify_seconds": 0.0354,
+      "notes": "Published 11-shell R=4 model (Phys. Rev. E 101, 043310)"
+    },
+    {
+      "label": "Compact 11-shell (Q=113, R=6, K=1)",
+      "Q": 113,
+      "num_shells": 11,
+      "max_R": 6,
+      "num_segments": 1,
+      "T_min": 0.697953322,
+      "T_max": 0.9527755844,
+      "certified_ratio_lo": 1.3650992901,
+      "certified_ratio_hi": 1.3650992901,
+      "verify_seconds": 0.0324,
+      "notes": "Single-basis 11-shell upgrade with (0,0,6)"
+    },
+    {
+      "label": "Best Single-Basis K=1 (Q=137, R=4)",
+      "Q": 137,
+      "num_shells": 11,
+      "max_R": 4,
+      "num_segments": 1,
+      "T_min": 0.9983309584,
+      "T_max": 1.8282077476,
+      "certified_ratio_lo": 1.8312642038,
+      "certified_ratio_hi": 1.8312642038,
+      "verify_seconds": 0.0377,
+      "notes": "Best single global degree-4 polynomial found"
+    },
+    {
+      "label": "Best R<=5 Multi-Basis (Q=149, K=7)",
+      "Q": 149,
+      "num_shells": 13,
+      "max_R": 5,
+      "num_segments": 7,
+      "T_min": 0.7033766566,
+      "T_max": 1.9985838894,
+      "certified_ratio_lo": 2.8414134455,
+      "certified_ratio_hi": 2.8414134455,
+      "verify_seconds": 0.3274,
+      "notes": "Piecewise-basis Caratheodory certificate within R<=5"
+    },
+    {
+      "label": "Current Certified Record (R<=6, Q<=150)",
+      "Q": 147,
+      "num_shells": 13,
+      "max_R": 6,
+      "num_segments": 5,
+      "T_min": 1.0057858442,
+      "T_max": 3.5158753648,
+      "certified_ratio_lo": 3.4956500779,
+      "certified_ratio_hi": 3.4956500779,
+      "verify_seconds": 0.2485,
+      "notes": "Best exact Sturm-certified piecewise-basis model"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "valid": true,
+  "instance": "LBM-D3-M9-R6-Q150",
+  "Q": 147,
+  "num_shells": 13,
+  "num_segments": 5,
+  "T_min": 1.0057858442,
+  "T_max": 3.5158753648,
+  "certified_ratio_lo": 3.4956500779,
+  "certified_ratio_hi": 3.4956500779,
+  "score": 3.49565008,
+  "record_ratio": 3.49565008,
+  "record_cutoff": 3.49575008,
+  "beats_record": false
+}
