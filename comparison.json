@@ -1,6 +1,7 @@
 {
   "instance": "LBM-D3-M9-R6-Q150",
-  "universal_Z3_T_min": 0.697953322,
+  "score_rule": "exact_floor_8dp_tie_at_cutoff_accepted",
+  "universal_Z3_T_min": "0.6979533220",
   "full_lattice_R6_Q2197_upper_bound": 6.211037,
   "benchmarks": [
     {
@@ -9,11 +10,20 @@
       "num_shells": 11,
       "max_R": 4,
       "num_segments": 1,
-      "T_min": 0.697953322,
-      "T_max": 0.9470745124,
-      "certified_ratio_lo": 1.3569310189,
-      "certified_ratio_hi": 1.3569310189,
-      "verify_seconds": 0.0354,
+      "basis_ranks": [
+        11
+      ],
+      "T_min_lo": "0.6979533220",
+      "T_min_hi": "0.6979533221",
+      "T_max_lo": "0.9470745123",
+      "T_max_hi": "0.9470745124",
+      "certified_ratio_lo_exact": "101691351437957/74942167305228",
+      "certified_ratio_hi_exact": "101691351437958/74942167305227",
+      "certified_ratio_lo": "1.3569310188",
+      "certified_ratio_hi": "1.3569310189",
+      "score": "1.35693101",
+      "score_units": 135693101,
+      "verify_seconds": 0.0382,
       "notes": "Published 11-shell R=4 model (Phys. Rev. E 101, 043310)"
     },
     {
@@ -22,11 +32,20 @@
       "num_shells": 11,
       "max_R": 6,
       "num_segments": 1,
-      "T_min": 0.697953322,
-      "T_max": 0.9527755844,
-      "certified_ratio_lo": 1.3650992901,
-      "certified_ratio_hi": 1.3650992901,
-      "verify_seconds": 0.0324,
+      "basis_ranks": [
+        11
+      ],
+      "T_min_lo": "0.6979533220",
+      "T_min_hi": "0.6979533221",
+      "T_max_lo": "0.9527755844",
+      "T_max_hi": "0.9527755845",
+      "certified_ratio_lo_exact": "163685599019893/119907467688364",
+      "certified_ratio_hi_exact": "163685599019894/119907467688363",
+      "certified_ratio_lo": "1.3650992901",
+      "certified_ratio_hi": "1.3650992902",
+      "score": "1.36509929",
+      "score_units": 136509929,
+      "verify_seconds": 0.0316,
       "notes": "Single-basis 11-shell upgrade with (0,0,6)"
     },
     {
@@ -35,11 +54,20 @@
       "num_shells": 11,
       "max_R": 4,
       "num_segments": 1,
-      "T_min": 0.9983309584,
-      "T_max": 1.8282077476,
-      "certified_ratio_lo": 1.8312642038,
-      "certified_ratio_hi": 1.8312642038,
-      "verify_seconds": 0.0377,
+      "basis_ranks": [
+        11
+      ],
+      "T_min_lo": "0.9983309583",
+      "T_min_hi": "0.9983309584",
+      "T_max_lo": "1.8282077476",
+      "T_max_hi": "1.8282077477",
+      "certified_ratio_lo_exact": "314083699450869/171511952668342",
+      "certified_ratio_hi_exact": "314083699450870/171511952668341",
+      "certified_ratio_lo": "1.8312642038",
+      "certified_ratio_hi": "1.8312642039",
+      "score": "1.83126420",
+      "score_units": 183126420,
+      "verify_seconds": 0.0412,
       "notes": "Best single global degree-4 polynomial found"
     },
     {
@@ -48,11 +76,26 @@
       "num_shells": 13,
       "max_R": 5,
       "num_segments": 7,
-      "T_min": 0.7033766566,
-      "T_max": 1.9985838894,
-      "certified_ratio_lo": 2.8414134455,
-      "certified_ratio_hi": 2.8414134455,
-      "verify_seconds": 0.3274,
+      "basis_ranks": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "T_min_lo": "0.7033766566",
+      "T_min_hi": "0.7033766567",
+      "T_max_lo": "1.9985838894",
+      "T_max_hi": "1.9985838895",
+      "certified_ratio_lo_exact": "343354097738609/120839189482169",
+      "certified_ratio_hi_exact": "171677048869305/60419594741084",
+      "certified_ratio_lo": "2.8414134455",
+      "certified_ratio_hi": "2.8414134456",
+      "score": "2.84141344",
+      "score_units": 284141344,
+      "verify_seconds": 0.2564,
       "notes": "Piecewise-basis Caratheodory certificate within R<=5"
     },
     {
@@ -61,11 +104,24 @@
       "num_shells": 13,
       "max_R": 6,
       "num_segments": 5,
-      "T_min": 1.0057858442,
-      "T_max": 3.5158753648,
-      "certified_ratio_lo": 3.4956500779,
-      "certified_ratio_hi": 3.4956500779,
-      "verify_seconds": 0.2485,
+      "basis_ranks": [
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "T_min_lo": "1.0057858442",
+      "T_min_hi": "1.0057858443",
+      "T_max_lo": "3.5158753647",
+      "T_max_hi": "3.5158753648",
+      "certified_ratio_lo_exact": "75502848542273/21599086539013",
+      "certified_ratio_hi_exact": "604022788338185/172792692312103",
+      "certified_ratio_lo": "3.4956500778",
+      "certified_ratio_hi": "3.4956500779",
+      "score": "3.49565007",
+      "score_units": 349565007,
+      "verify_seconds": 0.1481,
       "notes": "Best exact Sturm-certified piecewise-basis model"
     }
   ]

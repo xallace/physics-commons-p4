@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """
 Reproducible comparison benchmark table for LBM-D3-M9-R6-Q150.
-Runs check.py (exact rational + Sturm-sequence proof) on every benchmark model
-(published Spiller & Duenweg 2020, best single-basis K=1, best R=5 Q<=150,
-and current certified record) and writes comparison.json.
+Runs check.py (exact rational + isolating-interval Sturm-sequence proof) on every
+benchmark model (published Spiller & Duenweg 2020, compact R=6 upgrade, best
+single-basis K=1, best R<=5 Q<=150, and current certified record) and writes
+comparison.json and comparison.md.
 """
 
 from __future__ import annotations
@@ -37,10 +38,17 @@ def main() -> int:
             "num_shells": v["num_shells"],
             "max_R": max(max(s) for s in cert["shells"]),
             "num_segments": v["num_segments"],
-            "T_min": v["T_min"],
-            "T_max": v["T_max"],
+            "basis_ranks": v["basis_ranks"],
+            "T_min_lo": v["T_min_lo"],
+            "T_min_hi": v["T_min_hi"],
+            "T_max_lo": v["T_max_lo"],
+            "T_max_hi": v["T_max_hi"],
+            "certified_ratio_lo_exact": v["certified_ratio_lo_exact"],
+            "certified_ratio_hi_exact": v["certified_ratio_hi_exact"],
             "certified_ratio_lo": v["certified_ratio_lo"],
             "certified_ratio_hi": v["certified_ratio_hi"],
+            "score": v["score"],
+            "score_units": v["score_units"],
             "verify_seconds": round(dt, 4),
             "notes": notes,
         })
@@ -86,18 +94,47 @@ def main() -> int:
 
     out = {
         "instance": chk.INSTANCE_ID,
-        "universal_Z3_T_min": 0.6979533220,
+        "score_rule": "exact_floor_8dp_tie_at_cutoff_accepted",
+        "universal_Z3_T_min": "0.6979533220",
         "full_lattice_R6_Q2197_upper_bound": 6.211037,
         "benchmarks": rows,
     }
-    (ROOT / "comparison.json").write_text(json.dumps(out, indent=2), encoding="utf-8")
+    (ROOT / "comparison.json").write_text(json.dumps(out, indent=2) + "\n", encoding="utf-8")
 
-    print(f"{'Model':42s} | {'Q':>3s} | {'Sh':>2s} | {'R':>1s} | {'K':>2s} | {'T_min':>10s} | {'T_max':>10s} | {'Ratio':>12s} | {'Check(s)':>8s}")
-    print("-" * 112)
+    md_lines = [
+        "# Benchmark Comparison — LBM-D3-M9-R6-Q150",
+        "",
+        "Generated from `compare.py` (`comparison.json`) using `check.py` "
+        "(exact `fractions.Fraction` + isolating-interval Sturm-sequence proof; "
+        "zero floating-point arithmetic in verification or scoring). "
+        "Scores are exact 8-decimal floors $\\lfloor 10^8 (t_K/t_0) \\rfloor / 10^8$.",
+        "",
+        "| Model | $Q$ | Shells | Max $R$ | Segments $K$ | $T_{\\min}$ | $T_{\\max}$ | Certified Enclosure $[\\rho_{\\text{lo}}, \\rho_{\\text{hi}}]$ | Exact 8-dp Floor Score | `check.py` Time | Notes |",
+        "| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | --- |",
+    ]
     for r in rows:
+        is_rec = r["label"].startswith("Current Certified Record")
+        b = "**" if is_rec else ""
+        t_min_disp = r["T_min_lo"][:8]
+        t_max_disp = r["T_max_hi"][:8]
+        md_lines.append(
+            f"| {b}{r['label']}{b} | {b}{r['Q']}{b} | {b}{r['num_shells']}{b} | {b}{r['max_R']}{b} | "
+            f"{b}{r['num_segments']}{b} | {b}`{t_min_disp}`{b} | {b}`{t_max_disp}`{b} | "
+            f"`[{r['certified_ratio_lo']}, {r['certified_ratio_hi']}]` | "
+            f"{b}{r['score']}{b} | {b}{r['verify_seconds']:.4f} s{b} | {r['notes']} |"
+        )
+    md_lines.append(
+        "| *Infeasible reference:* full $R=6$ lattice | 2,197 | 84 | 6 | — | *`0.697953`* | *`4.335014`* | — | *6.211037* | — | Scaled LP full-lattice upper bound |"
+    )
+    (ROOT / "comparison.md").write_text("\n".join(md_lines) + "\n", encoding="utf-8")
+
+    print(f"{'Model':42s} | {'Q':>3s} | {'Sh':>2s} | {'R':>1s} | {'K':>2s} | {'Score (8dp)':>11s} | {'Outward 10dp Enclosure':>27s} | {'Check(s)':>8s}")
+    print("-" * 120)
+    for r in rows:
+        encl = f"[{r['certified_ratio_lo']}, {r['certified_ratio_hi']}]"
         print(
             f"{r['label']:42s} | {r['Q']:3d} | {r['num_shells']:2d} | {r['max_R']:1d} | {r['num_segments']:2d} | "
-            f"{r['T_min']:10.6f} | {r['T_max']:10.6f} | {r['certified_ratio_lo']:12.8f} | {r['verify_seconds']:8.4f}"
+            f"{r['score']:>11s} | {encl:>27s} | {r['verify_seconds']:8.4f}"
         )
     return 0
 
